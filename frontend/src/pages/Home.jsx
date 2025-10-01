@@ -5,7 +5,7 @@ const Home = () => {
   const [blogsData, setBlogsData] = useState([])
 
   useEffect(() => {
-    fetch("https://66c47ea4b026f3cc6cef9574.mockapi.io/api/v1/blogsData")
+    fetch("https://66c47ea4b026f3cc6cef9574.fuckapi.io/api/v1/blogsData")
       .then(res => { return res.json() })
       .then(data => { setBlogsData(data) })
   }, [])
